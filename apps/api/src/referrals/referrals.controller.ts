@@ -11,7 +11,7 @@ import {
   UseGuards,
 } from '@nestjs/common';
 import { ApiTags } from '@nestjs/swagger';
-import { ApiResponse } from '@ruidong/shared';
+import { ApiResponse } from '@stsoft/shared';
 import { BillingInternalClient } from '../billing/billing-internal.client';
 import { UserInternalClient } from '../user/user-internal.client';
 import { RequireAdminPermission } from '../common/decorators/admin-permission.decorator';

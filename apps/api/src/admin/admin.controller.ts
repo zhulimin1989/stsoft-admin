@@ -26,7 +26,7 @@ import {
 import { CurrentUser } from '../common/decorators/current-user.decorator';
 import { AdminJwtAuthGuard } from '../common/guards/admin-jwt-auth.guard';
 import { AdminPermissionGuard } from '../common/guards/admin-permission.guard';
-import { ApiResponse, createBundleSkuSchema, paginationSchema, updateBundleSkuSchema } from '@ruidong/shared';
+import { ApiResponse, createBundleSkuSchema, paginationSchema, updateBundleSkuSchema } from '@stsoft/shared';
 import {
   parseHistoricalPlatformLossApproval,
   parseHistoricalPlatformLossCreate,

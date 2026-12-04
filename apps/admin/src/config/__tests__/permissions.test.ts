@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { expandAdminPermissions, resolveAdminPermissions } from '@ruidong/shared';
+import { expandAdminPermissions, resolveAdminPermissions } from '@stsoft/shared';
 import {
   PAGE_PERMISSION_GROUPS,
   ROUTE_PERMISSIONS,

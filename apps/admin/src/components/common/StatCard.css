@@ -9,9 +9,9 @@
 
 /* Linear 化 KPI 卡:1px 边框、无投影、无图标方块 */
 .rt-stat {
-  background: transparent;
-  border: 1px solid var(--border-divider);
-  border-radius: var(--radius-card);
+  background: rgba(251, 253, 248, 0.55);
+  border: 1px solid rgba(27, 54, 93, 0.09);
+  border-radius: 10px;
   padding: 13px 15px 12px;
   min-width: 0;
 }

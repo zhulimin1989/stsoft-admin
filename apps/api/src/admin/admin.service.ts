@@ -34,8 +34,8 @@ import {
   type DeploymentLanguage,
   type DeploymentOAuthPublicConfig,
   type DeploymentRegion,
-} from '@ruidong/shared';
-import type { AdminPresetRole, AdminPermissionAtom } from '@ruidong/shared';
+} from '@stsoft/shared';
+import type { AdminPresetRole, AdminPermissionAtom } from '@stsoft/shared';
 import {
   DeploymentConfigSyncService,
   snapshotFromRow,

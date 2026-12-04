@@ -1,5 +1,5 @@
 import { ArgumentsHost, Logger } from '@nestjs/common';
-import { ErrorCode } from '@ruidong/shared';
+import { ErrorCode } from '@stsoft/shared';
 import { HttpExceptionFilter } from './http-exception.filter';
 
 function makeHost(reply: Record<string, jest.Mock>) {

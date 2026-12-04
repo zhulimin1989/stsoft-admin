@@ -1,6 +1,6 @@
 import { act, renderHook } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { EnterpriseAdminError as E } from '@ruidong/shared';
+import { EnterpriseAdminError as E } from '@stsoft/shared';
 import { enterpriseAdminCreationApi as api, EnterpriseCreationApiError } from '../../../api/v2/enterpriseAdminCreations';
 import { markerKey, useCreationFlow } from '../useCreationFlow';
 vi.mock('../../../api/v2/enterpriseAdminCreations', async original => {

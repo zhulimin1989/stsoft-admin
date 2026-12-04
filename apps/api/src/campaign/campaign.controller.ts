@@ -14,7 +14,7 @@ import { AdminJwtAuthGuard } from '../common/guards/admin-jwt-auth.guard';
 import { AdminPermissionGuard } from '../common/guards/admin-permission.guard';
 import { RequireAdminPermission } from '../common/decorators/admin-permission.decorator';
 import { BillingInternalClient } from '../billing/billing-internal.client';
-import { ApiResponse } from '@ruidong/shared';
+import { ApiResponse } from '@stsoft/shared';
 
 type CampaignBillingPeriod =
   | 'monthly'

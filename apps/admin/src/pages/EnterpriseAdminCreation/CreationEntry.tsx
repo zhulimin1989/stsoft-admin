@@ -1,7 +1,7 @@
 import { Button } from 'antd';
 import { PlusOutlined } from '@ant-design/icons';
 import { useLocation, useNavigate } from 'react-router-dom';
-import { ENTERPRISE_ADMIN_PERMISSION } from '@ruidong/shared';
+import { ENTERPRISE_ADMIN_PERMISSION } from '@stsoft/shared';
 import { usePermission } from '../../hooks/usePermission';
 import { useCreationCapabilities } from './useCreationCapabilities';
 

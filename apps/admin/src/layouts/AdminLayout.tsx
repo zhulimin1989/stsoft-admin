@@ -10,7 +10,7 @@ import {
   DeploymentUnitOutlined, ApartmentOutlined, CloudSyncOutlined, ProfileOutlined, InboxOutlined,
   BarChartOutlined, WalletOutlined, LineChartOutlined, BellOutlined, EyeOutlined, LockOutlined,
   UserOutlined, FileSearchOutlined, ExperimentOutlined, MessageOutlined, SettingOutlined,
-  SearchOutlined, LogoutOutlined, DownOutlined, ApiOutlined, DatabaseOutlined, DownloadOutlined,
+  SearchOutlined, LogoutOutlined, DownOutlined, DatabaseOutlined, DownloadOutlined,
   FileTextOutlined, BankOutlined,
   WarningOutlined,
 } from '@ant-design/icons';
@@ -324,8 +324,8 @@ export default function AdminLayout() {
       <aside className="rt-sider">
         <div className="rt-sider-top">
           <div className="rt-brand">
-            <span className="rt-brand-mark"><ApiOutlined /></span>
-            <span className="rt-brand-text">睿动 Admin</span>
+            <img className="rt-brand-logo" src="/stsoft-logo-full.svg" alt="STSoft" />
+            <span className="rt-brand-suffix">Admin</span>
           </div>
           <div className="rt-nav-search">
             <SearchOutlined className="rt-nav-search-icon" />

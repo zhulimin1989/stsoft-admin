@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { createChannelSchema, updateChannelSchema } from '@ruidong/shared';
+import { createChannelSchema, updateChannelSchema } from '@stsoft/shared';
 
 const baseChannel = {
   name: 'OpenAI main',

@@ -201,7 +201,7 @@ importers:
       '@ant-design/pro-components':
         specifier: ^2.8.10
         version: 2.8.10(antd@5.29.3(luxon@3.7.2)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(rc-field-form@2.7.1(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
-      '@ruidong/shared':
+      '@stsoft/shared':
         specifier: workspace:*
         version: link:../../packages/shared
       '@sentry/react':
@@ -334,7 +334,7 @@ importers:
       '@prisma/client':
         specifier: ^6.0.0
         version: 6.19.2(prisma@6.19.2(typescript@5.9.3))(typescript@5.9.3)
-      '@ruidong/shared':
+      '@stsoft/shared':
         specifier: workspace:*
         version: link:../../packages/shared
       '@sentry/nestjs':

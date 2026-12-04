@@ -14,7 +14,7 @@ export function MetricChart<T extends Record<string, unknown>>({
   dataKey,
   xKey = 'date' as keyof T & string,
   height = 200,
-  color = '#002FA7',
+  color = '#0E2A47',
 }: MetricChartProps<T>) {
   const gradientId = useId().replace(/:/g, '');
   return (
@@ -27,7 +27,7 @@ export function MetricChart<T extends Record<string, unknown>>({
               <stop offset="100%" stopColor={color} stopOpacity={0.02} />
             </linearGradient>
           </defs>
-          <CartesianGrid stroke="#F1ECE2" vertical={false} />
+          <CartesianGrid stroke="#E3EAE1" vertical={false} />
           <XAxis dataKey={xKey as string} tick={{ fontSize: 11, fill: '#8B94A3' }} />
           <YAxis tick={{ fontSize: 11, fill: '#8B94A3' }} />
           <Tooltip />

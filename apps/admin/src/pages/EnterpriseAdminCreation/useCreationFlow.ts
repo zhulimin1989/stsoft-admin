@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import {
   enterpriseAdminCreationSchema, normalizeMainlandPhone, EnterpriseAdminError as E,
   type EnterpriseAdminCreationInput, type EnterpriseAdminLicenseUpload, type EnterpriseAdminOwnerLookup,
-} from '@ruidong/shared';
+} from '@stsoft/shared';
 import { creationError, enterpriseAdminCreationApi as api } from '../../api/v2/enterpriseAdminCreations';
 import { secureRandomUuid } from '../../utils/secureRandomUuid';
 

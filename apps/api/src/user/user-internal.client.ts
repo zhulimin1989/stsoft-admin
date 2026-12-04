@@ -5,7 +5,7 @@ import {
   InternalServerErrorException,
 } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
-import { DeploymentConfigSnapshot, EnterpriseAdminError as E, ErrorCode } from '@ruidong/shared';
+import { DeploymentConfigSnapshot, EnterpriseAdminError as E, ErrorCode } from '@stsoft/shared';
 import { enterpriseAdminFailure } from '../enterprise-admin/enterprise-admin-http';
 import { enterpriseAdminUuid } from '../common/telemetry/enterprise-admin-telemetry';
 import { signedAdminContextHeaders } from '../common/internal-auth/signed-admin-context';

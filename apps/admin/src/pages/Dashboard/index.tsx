@@ -122,7 +122,7 @@ export default function DashboardPage() {
             <h3>收款趋势</h3>
             <span className="rt-panel-sub">{periodLabel} · {platformCurrency.toUpperCase()}</span>
           </header>
-          <MetricChart data={paymentTrend} dataKey="value" height={220} color="#2F7D68" />
+          <MetricChart data={paymentTrend} dataKey="value" height={220} color="#2A9B8F" />
         </section>
       </div>
 

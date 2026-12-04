@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
-import { EnterpriseAdminCapabilities, EnterpriseAdminError as E } from '@ruidong/shared';
+import { EnterpriseAdminCapabilities, EnterpriseAdminError as E } from '@stsoft/shared';
 import { UserInternalClient } from '../user/user-internal.client';
 import { AdminActivityLogService } from '../admin/admin-activity-log.service';
 import { getAdminRequestContext } from '../common/request/admin-context';

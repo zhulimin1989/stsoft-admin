@@ -6,7 +6,7 @@ import {
   type EnterpriseAdminCreationInput, type EnterpriseAdminCheckInput,
   type EnterpriseAdminCreationRecord, type EnterpriseAdminListInput, type EnterpriseAdminRecoveryReport,
   type EnterpriseAdminHistory, type EnterpriseAdminHistoryInput, enterpriseAdminListSchema, enterpriseAdminHistorySchema,
-} from '@ruidong/shared';
+} from '@stsoft/shared';
 import * as validate from './enterpriseAdminRecordValidation';
 import { secureRandomUuid } from '../../utils/secureRandomUuid';
 

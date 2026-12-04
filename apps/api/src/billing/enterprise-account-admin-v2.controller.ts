@@ -11,7 +11,7 @@ import {
   Res,
   UseGuards,
 } from '@nestjs/common';
-import type { ApiResponse } from '@ruidong/shared';
+import type { ApiResponse } from '@stsoft/shared';
 import type { FastifyReply } from 'fastify';
 import { RequireAdminPermission } from '../common/decorators/admin-permission.decorator';
 import { AdminJwtAuthGuard } from '../common/guards/admin-jwt-auth.guard';

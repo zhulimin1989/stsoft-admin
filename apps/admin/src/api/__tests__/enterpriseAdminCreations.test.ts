@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
-import { EnterpriseAdminError as E } from '@ruidong/shared';
+import { EnterpriseAdminError as E } from '@stsoft/shared';
 const mocks=vi.hoisted(()=>({request:vi.fn(),get:vi.fn()}));
 vi.mock('axios',async original=>{const module=await original<typeof import('axios')>();return{...module,default:{...module.default,create:()=>mocks,isAxiosError:(error:any)=>error?.isAxiosError===true}};});
 import { enterpriseAdminCreationApi as api, EnterpriseCreationApiError } from '../v2/enterpriseAdminCreations';

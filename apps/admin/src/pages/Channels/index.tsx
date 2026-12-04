@@ -40,7 +40,7 @@ import type {
   CHANNEL_PROVIDER_PROFILES,
   CHANNEL_SERVED_INBOUND_PROTOCOLS,
   CHANNEL_SDK_TYPES,
-} from '@ruidong/shared';
+} from '@stsoft/shared';
 import {
   PageHeader,
   StatCard,

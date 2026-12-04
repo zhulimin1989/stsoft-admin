@@ -1,18 +1,18 @@
-// stsoft Admin Theme — Linear 化改版(纸色底 + 克莱因蓝 IKB accent)
+// STSoft Admin Theme — Linear 化改版(纸色底 + 克莱因蓝 IKB accent)
 // 2026-06: 与 codesphere-frontend-saas 解除镜像,admin 独立维护。
-// C 端(saas)保持 stsoft 深海蓝体系;admin 后台走本主题,两者只共享纸色底。
+// C 端(saas)保持 STSoft 深海蓝体系;admin 后台走本主题,两者只共享纸色底。
 export const theme = {
   colors: {
-    // Primary — 克莱因蓝 IKB
-    primary: '#002FA7',
-    primaryHover: '#0E3CB5',
-    primaryDark: '#0A0F1A',
-    primaryLight: 'rgba(0, 47, 167, 0.06)',
+    // Primary — 深海蓝 ink(与登录页 auth canvas 一致)
+    primary: '#0E2A47',
+    primaryHover: '#19295B',
+    primaryDark: '#1B365D',
+    primaryLight: 'rgba(14, 42, 71, 0.06)',
     secondary: '#4A7FA5',
-    accent: '#002FA7',
+    accent: '#2EC6D6',
     honey: '#E8B464',
-    mist: '#F5F2EC',
-    paper: '#FCFBF8',
+    mist: '#EDF2E9',
+    paper: '#FBFDF8',
     stone400: '#C9CDD3',
     stone600: '#6B7280',
     stone800: '#2A2F3A',
@@ -53,10 +53,10 @@ export const theme = {
 
     // 背景色
     background: 'transparent',
-    bgBody: '#F5F2EC',
-    bgPanel: '#FCFBF8',
-    bgHover: 'rgba(0, 47, 167, 0.045)',
-    bgActive: 'rgba(0, 47, 167, 0.08)',
+    bgBody: '#EDF2E9',
+    bgPanel: '#FBFDF8',
+    bgHover: 'rgba(14, 42, 71, 0.045)',
+    bgActive: 'rgba(14, 42, 71, 0.08)',
 
     // 文字色
     text: '#2A2F3A',
@@ -95,16 +95,16 @@ export const theme = {
     glassBorder: '#C9CDD3',
     glassInnerBorder: 'rgba(0, 47, 167, 0.04)',
 
-    // Klein blue alpha variants
-    primaryAlpha06: 'rgba(0, 47, 167, 0.06)',
-    primaryAlpha08: 'rgba(0, 47, 167, 0.08)',
-    primaryAlpha10: 'rgba(0, 47, 167, 0.10)',
-    primaryAlpha15: 'rgba(0, 47, 167, 0.15)',
-    primaryAlpha20: 'rgba(0, 47, 167, 0.20)',
-    primaryAlpha35: 'rgba(0, 47, 167, 0.35)',
+    // Deep-sea ink alpha variants
+    primaryAlpha06: 'rgba(14, 42, 71, 0.06)',
+    primaryAlpha08: 'rgba(14, 42, 71, 0.08)',
+    primaryAlpha10: 'rgba(14, 42, 71, 0.10)',
+    primaryAlpha15: 'rgba(14, 42, 71, 0.15)',
+    primaryAlpha20: 'rgba(14, 42, 71, 0.20)',
+    primaryAlpha35: 'rgba(14, 42, 71, 0.35)',
 
-    auroraGlow: 'rgba(0, 47, 167, 0.18)',
-    auroraGlowLight: 'rgba(0, 47, 167, 0.05)',
+    auroraGlow: 'rgba(46, 198, 214, 0.18)',
+    auroraGlowLight: 'rgba(46, 198, 214, 0.05)',
 
   },
 
@@ -180,7 +180,7 @@ export const antdTheme = {
     colorBgLayout: theme.colors.bgBody,
     colorBgContainer: theme.colors.bgPanel,
     colorBorder: theme.colors.border,
-    colorBorderSecondary: '#EFEAE0',
+    colorBorderSecondary: 'rgba(27, 54, 93, 0.08)',
     colorText: theme.colors.textPrimary,
     colorTextSecondary: theme.colors.textSecondary,
     fontFamily: theme.fonts.sans,
@@ -201,9 +201,9 @@ export const antdTheme = {
     Input: {
       borderRadius: 6,
       fontFamily: theme.fonts.sans,
-      activeBorderColor: '#002FA7',
-      hoverBorderColor: '#4A7FA5',
-      activeShadow: '0 0 0 3px rgba(0, 47, 167, 0.12)',
+      activeBorderColor: '#0E2A47',
+      hoverBorderColor: '#5B7A96',
+      activeShadow: '0 0 0 3px rgba(14, 42, 71, 0.12)',
     },
     Select: {
       borderRadius: 6,

@@ -19,7 +19,7 @@ import type {
   BundleSku,
   CreateBundleSkuInput,
   UpdateBundleSkuInput,
-} from '@ruidong/shared';
+} from '@stsoft/shared';
 import {
   PageHeader,
   StatCard,

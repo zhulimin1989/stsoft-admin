@@ -1,5 +1,5 @@
 import { Body, Controller, Post, UseGuards } from '@nestjs/common';
-import type { ApiResponse } from '@ruidong/shared';
+import type { ApiResponse } from '@stsoft/shared';
 import { RequireAdminPermission } from '../common/decorators/admin-permission.decorator';
 import { AdminJwtAuthGuard } from '../common/guards/admin-jwt-auth.guard';
 import { AdminPermissionGuard } from '../common/guards/admin-permission.guard';

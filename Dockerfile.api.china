@@ -14,9 +14,9 @@ COPY apps/admin/package.json apps/admin/
 RUN pnpm install --frozen-lockfile --prod=false
 COPY packages/shared packages/shared
 COPY apps/api apps/api
-RUN pnpm --filter @ruidong/api prisma:generate
-RUN pnpm --filter @ruidong/shared build
-RUN pnpm --filter @ruidong/api build
+RUN pnpm --filter @stsoft/api prisma:generate
+RUN pnpm --filter @stsoft/shared build
+RUN pnpm --filter @stsoft/api build
 WORKDIR /app/apps/api
 EXPOSE 3001
 USER node

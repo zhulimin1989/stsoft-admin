@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import type { EnterpriseAdminRecoveryReport } from '@ruidong/shared';
+import type { EnterpriseAdminRecoveryReport } from '@stsoft/shared';
 import { creationError, enterpriseAdminCreationApi as api } from '../../api/v2/enterpriseAdminCreations';
 import { uuid } from '../../api/v2/enterpriseAdminRecordValidation';
 import { secureRandomUuid } from '../../utils/secureRandomUuid';

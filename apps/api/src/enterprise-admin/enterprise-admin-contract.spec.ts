@@ -4,7 +4,7 @@ import {
   enterpriseAdminListSchema,
   enterpriseAdminOwnerLookupSchema,
   enterpriseAdminHistorySchema,
-} from '@ruidong/shared';
+} from '@stsoft/shared';
 
 const input = {
   enterpriseName: '示例有限公司',

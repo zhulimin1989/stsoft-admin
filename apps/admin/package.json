@@ -1,5 +1,5 @@
 {
-  "name": "@ruidong/admin",
+  "name": "@stsoft/admin",
   "version": "0.2.0",
   "private": true,
   "type": "module",
@@ -18,7 +18,7 @@
   "dependencies": {
     "@ant-design/icons": "^6.1.0",
     "@ant-design/pro-components": "^2.8.10",
-    "@ruidong/shared": "workspace:*",
+    "@stsoft/shared": "workspace:*",
     "@sentry/react": "^10.49.0",
     "antd": "^5.29.3",
     "axios": "^1.13.6",

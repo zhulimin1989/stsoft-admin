@@ -1,7 +1,7 @@
 import { PrismaClient } from '@prisma/client';
 import * as bcrypt from 'bcrypt';
-import { ADMIN_PRESET_ROLE_PERMISSIONS, BCRYPT_SALT_ROUNDS } from '@ruidong/shared';
-import type { AdminPresetRole } from '@ruidong/shared';
+import { ADMIN_PRESET_ROLE_PERMISSIONS, BCRYPT_SALT_ROUNDS } from '@stsoft/shared';
+import type { AdminPresetRole } from '@stsoft/shared';
 
 const adminDatabaseUrl = process.env.ADMIN_DATABASE_URL || process.env.DATABASE_URL;
 

@@ -27,7 +27,7 @@ vi.mock('../../../hooks/usePermission', () => ({
 const subscriptionRow = {
   id: 'sub-1',
   tenantId: 'tenant-1',
-  tenantName: 'stsoft studio',
+  tenantName: 'STSoft studio',
   tenantType: 'personal',
   tenantStatus: 'ACTIVE',
   accountId: 'acct-1',
@@ -35,7 +35,7 @@ const subscriptionRow = {
   userId: 'user-1',
   userEmail: 'shine.lee.211@gmail.com',
   userNickname: 'shine_lee_211',
-  productName: 'stsoft studio',
+  productName: 'STSoft studio',
   productSlug: 'stsoft-studio',
   planId: 'plan-1',
   planName: 'Pro',
@@ -78,7 +78,7 @@ describe('SubscriptionsPage grant credits modal', () => {
     });
     mocks.grantCredits.mockResolvedValue({});
     mocks.listProducts.mockResolvedValue([
-      { id: 'product-1', name: 'stsoft studio', slug: 'stsoft-studio' },
+      { id: 'product-1', name: 'STSoft studio', slug: 'stsoft-studio' },
     ]);
   });
 

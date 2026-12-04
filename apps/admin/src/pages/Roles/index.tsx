@@ -14,7 +14,7 @@ import {
   Typography,
   message,
 } from 'antd';
-import { expandAdminPermissions } from '@ruidong/shared';
+import { expandAdminPermissions } from '@stsoft/shared';
 import { PlusOutlined } from '@ant-design/icons';
 import {
   PageHeader,

@@ -9,7 +9,7 @@ import {
   UseGuards,
 } from '@nestjs/common';
 import { ApiTags } from '@nestjs/swagger';
-import { ApiResponse } from '@ruidong/shared';
+import { ApiResponse } from '@stsoft/shared';
 import { CurrentUser } from '../common/decorators/current-user.decorator';
 import { RequireAdminPermission } from '../common/decorators/admin-permission.decorator';
 import { AdminJwtAuthGuard } from '../common/guards/admin-jwt-auth.guard';

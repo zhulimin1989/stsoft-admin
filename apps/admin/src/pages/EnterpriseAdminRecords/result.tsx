@@ -1,6 +1,6 @@
 import { Navigate, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { Alert, Button, Card, Descriptions, Modal, Space, Tag, Typography } from 'antd';
-import { ENTERPRISE_ADMIN_PERMISSION } from '@ruidong/shared';
+import { ENTERPRISE_ADMIN_PERMISSION } from '@stsoft/shared';
 import { PageHeader } from '../../components/common';
 import { useAuthStore } from '../../stores/auth-store';
 import { usePermission } from '../../hooks/usePermission';

@@ -48,7 +48,7 @@ export default defineConfig({
   // pnpm links workspace packages outside node_modules. Pre-bundle the shared
   // CommonJS build in dev so browsers receive valid ESM named exports.
   optimizeDeps: {
-    include: ['@ruidong/shared'],
+    include: ['@stsoft/shared'],
   },
   resolve: {
     alias: {

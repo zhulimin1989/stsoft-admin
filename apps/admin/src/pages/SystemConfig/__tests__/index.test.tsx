@@ -24,7 +24,7 @@ vi.mock('../../../contexts/PlatformConfigContext', () => ({
 }));
 
 const domesticConfig = {
-  basicInfo: { siteName: '睿动' },
+  basicInfo: { siteName: '石棠' },
   emailConfig: { smtpPort: 587 },
   platformConfig: { region: 'domestic', currency: 'cny', defaultLanguage: 'zh' },
   oauthConfig: {},

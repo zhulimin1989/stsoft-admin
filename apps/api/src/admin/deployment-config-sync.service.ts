@@ -6,7 +6,7 @@ import {
   type DeploymentLanguage,
   type DeploymentOAuthPublicConfig,
   type DeploymentRegion,
-} from '@ruidong/shared';
+} from '@stsoft/shared';
 import { BillingInternalClient } from '../billing/billing-internal.client';
 import {
   getAdminRequestContext,

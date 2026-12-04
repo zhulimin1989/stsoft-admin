@@ -10,7 +10,7 @@ import {
   AdminPermissionAtom,
   expandAdminPermissions,
   resolveAdminPermissions,
-} from '@ruidong/shared';
+} from '@stsoft/shared';
 import { PrismaService } from '../../prisma/prisma.service';
 import { RedisService } from '../../redis/redis.service';
 import {

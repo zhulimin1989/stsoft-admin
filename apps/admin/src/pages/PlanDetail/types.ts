@@ -1,4 +1,4 @@
-import type { CreatePlanInput } from '@ruidong/shared';
+import type { CreatePlanInput } from '@stsoft/shared';
 import type { CodingPlanFulfillmentMode } from './codingPlanFulfillment';
 
 export interface ProductInfo {

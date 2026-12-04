@@ -1,7 +1,7 @@
 import { Injectable, Logger } from '@nestjs/common';
 import { PrismaService } from '../prisma/prisma.service';
 import { getAdminRequestContext } from '../common/request/admin-context';
-import { EnterpriseAdminError, ErrorCode } from '@ruidong/shared';
+import { EnterpriseAdminError, ErrorCode } from '@stsoft/shared';
 
 function stringifyAuditValue(value: unknown): string | null {
   if (value === undefined || value === null) return null;

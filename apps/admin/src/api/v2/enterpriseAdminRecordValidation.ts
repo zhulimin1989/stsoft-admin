@@ -1,4 +1,4 @@
-import { ENTERPRISE_ADMIN_PUBLIC_STATUSES, ENTERPRISE_ADMIN_HISTORY_ACTIONS, EnterpriseAdminError as E, ErrorCode } from '@ruidong/shared';
+import { ENTERPRISE_ADMIN_PUBLIC_STATUSES, ENTERPRISE_ADMIN_HISTORY_ACTIONS, EnterpriseAdminError as E, ErrorCode } from '@stsoft/shared';
 export const uuid = (v:unknown):v is string => typeof v==='string'&&/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(v);
 const identifier=(v:unknown)=>typeof v==='string'&&v.length>0&&v.length<=64;
 const nullableId=(v:unknown)=>v===null||identifier(v);

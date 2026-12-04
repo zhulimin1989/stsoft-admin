@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { createProductSchema, updateProductSchema } from '@ruidong/shared';
+import { createProductSchema, updateProductSchema } from '@stsoft/shared';
 import {
   normalizePaymentCallbackOrigin,
   normalizePaymentCallbackOrigins,

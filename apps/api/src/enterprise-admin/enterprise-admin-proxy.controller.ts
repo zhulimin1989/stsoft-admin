@@ -2,7 +2,7 @@ import { Body, Controller, Get, HttpCode, Param, Post, Query, Req, Res, UseGuard
 import { z } from 'zod';
 import { FastifyRequest, FastifyReply } from 'fastify';
 import { ENTERPRISE_ADMIN_PERMISSION, EnterpriseAdminError as E, enterpriseAdminCreationSchema, enterpriseAdminOwnerLookupSchema,
-  enterpriseAdminCheckSchema, enterpriseAdminEmptySchema, enterpriseAdminResolveSchema, enterpriseAdminListSchema, enterpriseAdminRecoveryScanSchema, enterpriseAdminHistorySchema } from '@ruidong/shared';
+  enterpriseAdminCheckSchema, enterpriseAdminEmptySchema, enterpriseAdminResolveSchema, enterpriseAdminListSchema, enterpriseAdminRecoveryScanSchema, enterpriseAdminHistorySchema } from '@stsoft/shared';
 import { AdminJwtAuthGuard } from '../common/guards/admin-jwt-auth.guard';
 import { AdminPermissionGuard } from '../common/guards/admin-permission.guard';
 import { RequireAdminPermission } from '../common/decorators/admin-permission.decorator';

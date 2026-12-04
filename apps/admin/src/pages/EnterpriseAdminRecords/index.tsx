@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Navigate, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import { Alert, Button, Form, Input, Select, Space, Tag, Typography } from 'antd';
-import { ENTERPRISE_ADMIN_PERMISSION, ENTERPRISE_ADMIN_PUBLIC_STATUSES, enterpriseAdminListSchema, type EnterpriseAdminCreationRecord } from '@ruidong/shared';
+import { ENTERPRISE_ADMIN_PERMISSION, ENTERPRISE_ADMIN_PUBLIC_STATUSES, enterpriseAdminListSchema, type EnterpriseAdminCreationRecord } from '@stsoft/shared';
 import { PageHeader, DataTable } from '../../components/common';
 import { usePermission } from '../../hooks/usePermission';
 import { useAuthStore } from '../../stores/auth-store';

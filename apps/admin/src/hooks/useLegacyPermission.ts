@@ -1,4 +1,4 @@
-import { expandAdminPermissions } from '@ruidong/shared';
+import { expandAdminPermissions } from '@stsoft/shared';
 
 /**
  * Legacy permission mapping.

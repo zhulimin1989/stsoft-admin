@@ -11,7 +11,7 @@ database migrations.
 Apply the admin Prisma migrations from `codesphere-admin/apps/api`:
 
 ```bash
-ADMIN_DATABASE_URL='postgresql://...' pnpm --filter @ruidong/api prisma:migrate:admin:deploy
+ADMIN_DATABASE_URL='postgresql://...' pnpm --filter @stsoft/api prisma:migrate:admin:deploy
 ```
 
 The deployment applies these admin-owned changes:
@@ -91,9 +91,9 @@ Admin production should not set:
 Run these checks before deploying:
 
 ```bash
-ADMIN_DATABASE_URL='postgresql://...' pnpm --filter @ruidong/api exec prisma validate --schema prisma/admin/schema.prisma
+ADMIN_DATABASE_URL='postgresql://...' pnpm --filter @stsoft/api exec prisma validate --schema prisma/admin/schema.prisma
 pnpm db-boundary:check
-ADMIN_DATABASE_URL='postgresql://...' pnpm --filter @ruidong/api typecheck
-ADMIN_DATABASE_URL='postgresql://...' pnpm --filter @ruidong/api test -- --runInBand
-ADMIN_DATABASE_URL='postgresql://...' pnpm --filter @ruidong/api build
+ADMIN_DATABASE_URL='postgresql://...' pnpm --filter @stsoft/api typecheck
+ADMIN_DATABASE_URL='postgresql://...' pnpm --filter @stsoft/api test -- --runInBand
+ADMIN_DATABASE_URL='postgresql://...' pnpm --filter @stsoft/api build
 ```

@@ -6,7 +6,7 @@ import { VERSION_NEUTRAL, VersioningType, Logger } from '@nestjs/common';
 import cookie from '@fastify/cookie';
 import { randomUUID } from 'crypto';
 import { request as rawHttp } from 'http';
-import { EnterpriseAdminError as E, ENTERPRISE_ADMIN_PERMISSION } from '@ruidong/shared';
+import { EnterpriseAdminError as E, ENTERPRISE_ADMIN_PERMISSION } from '@stsoft/shared';
 import { PrismaService } from '../prisma/prisma.service';
 import { RedisService } from '../redis/redis.service';
 import { AdminJwtAuthGuard } from '../common/guards/admin-jwt-auth.guard';

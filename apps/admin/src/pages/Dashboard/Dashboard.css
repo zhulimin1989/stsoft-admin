@@ -5,9 +5,9 @@
   margin-bottom: 14px;
 }
 .rt-panel {
-  background: var(--bg-panel);
-  border: 1px solid var(--border-soft);
-  border-radius: var(--radius-card);
+  background: rgba(251, 253, 248, 0.72);
+  border: 1px solid rgba(27, 54, 93, 0.09);
+  border-radius: 12px;
   padding: 14px;
 }
 .rt-panel header {
@@ -32,7 +32,7 @@
   height: 80px;
   display: flex; align-items: center; justify-content: center;
   color: var(--text-muted); font-size: var(--fs-sm);
-  background: rgba(0,47,167,0.02); border-radius: 6px;
+  background: rgba(46, 198, 214, 0.05); border-radius: 8px;
 }
 
 .rt-dashboard-products {
@@ -83,7 +83,7 @@
 .rt-product-revenue-bar {
   height: 8px;
   border-radius: 999px;
-  background: rgba(47, 125, 104, 0.09);
+  background: rgba(42, 155, 143, 0.12);
   overflow: hidden;
 }
 
@@ -92,7 +92,7 @@
   height: 100%;
   min-width: 0;
   border-radius: inherit;
-  background: #2F7D68;
+  background: #2A9B8F;
 }
 
 .rt-product-revenue-money {

@@ -125,7 +125,7 @@ describe('AdminService - CodingPlan workspace', () => {
         {
           id: 'plan-cp-self',
           productId: 'product-self',
-          name: 'stsoft Model Pack',
+          name: 'STSoft Model Pack',
           planType: 'coding_plan',
           monthlyCredits: 500,
           isActive: true,
@@ -417,12 +417,12 @@ describe('AdminService - CodingPlan workspace', () => {
       ],
     });
     billingClient.createOrUpdatePlan.mockResolvedValue({
-      data: { id: 'plan-self-pro', productId: 'product-cp', name: 'stsoft Pro' },
+      data: { id: 'plan-self-pro', productId: 'product-cp', name: 'STSoft Pro' },
     });
 
     const result = await service.createCodingPlanPlan({
       productId: 'product-cp',
-      name: 'stsoft Pro',
+      name: 'STSoft Pro',
       fulfillmentMode: 'platform_model_package',
       isActive: true,
       monthlyCredits: 1000,
@@ -451,7 +451,7 @@ describe('AdminService - CodingPlan workspace', () => {
     expect(billingClient.createOrUpdatePlan).toHaveBeenCalledWith(
       expect.objectContaining({
         productId: 'product-cp',
-        name: 'stsoft Pro',
+        name: 'STSoft Pro',
         planType: 'coding_plan',
         monthlyCredits: 1000,
         features: [],
@@ -494,12 +494,12 @@ describe('AdminService - CodingPlan workspace', () => {
       ],
     });
     billingClient.createOrUpdatePlan.mockResolvedValue({
-      data: { id: 'plan-self-pro', productId: 'product-cp', name: 'stsoft Pro' },
+      data: { id: 'plan-self-pro', productId: 'product-cp', name: 'STSoft Pro' },
     });
 
     await service.createCodingPlanPlan({
       productId: 'product-cp',
-      name: 'stsoft Pro',
+      name: 'STSoft Pro',
       fulfillmentMode: 'platform_model_package',
       isActive: true,
       platformPackage: {
@@ -518,7 +518,7 @@ describe('AdminService - CodingPlan workspace', () => {
     billingClient.getPlanById.mockResolvedValue({
       id: 'plan-self-pro',
       productId: 'product-cp',
-      name: 'stsoft Pro',
+      name: 'STSoft Pro',
       isActive: true,
     });
     billingClient.listProducts.mockResolvedValue({
@@ -527,7 +527,7 @@ describe('AdminService - CodingPlan workspace', () => {
 
     await expect(service.updateCodingPlanPlan('plan-self-pro', {
       productId: 'product-cp',
-      name: 'stsoft Pro',
+      name: 'STSoft Pro',
       fulfillmentMode: 'platform_model_package',
       platformPackage: { modelAccess: [], routePolicies: [], quotaTemplateIds: [] },
     })).rejects.toThrow('已上架的自营套餐不可编辑');
@@ -535,7 +535,7 @@ describe('AdminService - CodingPlan workspace', () => {
   });
 
   it('publish/unpublish 委托 billing setPlanActive(自营)', async () => {
-    billingClient.getPlanById.mockResolvedValue({ id: 'plan-self-pro', productId: 'product-cp', name: 'stsoft Pro' });
+    billingClient.getPlanById.mockResolvedValue({ id: 'plan-self-pro', productId: 'product-cp', name: 'STSoft Pro' });
     billingClient.listProducts.mockResolvedValue({
       items: [{ id: 'product-cp', name: 'CodingPlan', slug: 'coding-plan', billingMode: 'CODING_PLAN', isActive: true }],
     });
@@ -551,7 +551,7 @@ describe('AdminService - CodingPlan workspace', () => {
     billingClient.getPlanById.mockResolvedValue({
       id: 'plan-self-pro',
       productId: 'product-cp',
-      name: 'stsoft Pro',
+      name: 'STSoft Pro',
       planType: 'coding_plan',
       isActive: true,
     });
@@ -579,7 +579,7 @@ describe('AdminService - CodingPlan workspace', () => {
 
     await expect(service.createCodingPlanPlan({
       productId: 'product-cp',
-      name: 'stsoft Pro',
+      name: 'STSoft Pro',
       fulfillmentMode: 'platform_model_package',
       isActive: false,
       platformPackage: {
@@ -608,13 +608,13 @@ describe('AdminService - CodingPlan workspace', () => {
       .mockRejectedValueOnce(new Error('template not found'))
       .mockResolvedValueOnce({ id: 'quota-basic', isActive: true });
     billingClient.createOrUpdatePlan.mockResolvedValue({
-      data: { id: 'plan-self-pro', productId: 'product-cp', name: 'stsoft Pro' },
+      data: { id: 'plan-self-pro', productId: 'product-cp', name: 'STSoft Pro' },
     });
 
     // 第一个模板已删除（抛错按无效处理），第二个启用中 → 放行
     await expect(service.createCodingPlanPlan({
       productId: 'product-cp',
-      name: 'stsoft Pro',
+      name: 'STSoft Pro',
       fulfillmentMode: 'platform_model_package',
       isActive: true,
       platformPackage: {

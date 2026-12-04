@@ -1,6 +1,6 @@
 import { HttpException } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
-import { EnterpriseAdminError as E, ErrorCode } from '@ruidong/shared';
+import { EnterpriseAdminError as E, ErrorCode } from '@stsoft/shared';
 export { ADMIN_CREATIONS_PREFIX, isEnterpriseAdminUrl, enterpriseAdminTelemetryPath, enterpriseAdminOperationId } from '../common/telemetry/enterprise-admin-telemetry';
 export function enterpriseAdminMaxBytes(config: ConfigService) {
   const bytes = Number(config.get('ENTERPRISE_VERIFY_MAX_FILE_BYTES'));

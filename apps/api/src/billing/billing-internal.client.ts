@@ -7,7 +7,7 @@ import {
   Logger,
 } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
-import type { DeploymentConfigSnapshot } from '@ruidong/shared';
+import type { DeploymentConfigSnapshot } from '@stsoft/shared';
 import { Readable } from 'stream';
 import { signedAdminContextHeaders } from '../common/internal-auth/signed-admin-context';
 import { getAdminRequestContext } from '../common/request/admin-context';

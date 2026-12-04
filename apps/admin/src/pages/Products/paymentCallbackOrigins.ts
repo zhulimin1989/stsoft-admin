@@ -2,8 +2,8 @@ import {
   canonicalizePaymentCallbackOrigin,
   PAYMENT_CALLBACK_ORIGIN_MAX_COUNT,
   PAYMENT_CALLBACK_ORIGIN_MAX_LENGTH,
-} from '@ruidong/shared';
-import type { PaymentCallbackMode, ProductPaymentCallbacks } from '@ruidong/shared';
+} from '@stsoft/shared';
+import type { PaymentCallbackMode, ProductPaymentCallbacks } from '@stsoft/shared';
 
 export const MAX_PAYMENT_CALLBACK_ORIGINS = PAYMENT_CALLBACK_ORIGIN_MAX_COUNT;
 export const MAX_PAYMENT_CALLBACK_ORIGIN_LENGTH = PAYMENT_CALLBACK_ORIGIN_MAX_LENGTH;

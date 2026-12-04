@@ -3,7 +3,7 @@ import { UserInternalClient } from '../user/user-internal.client';
 import { runWithAdminRequestContext, clearAdminRequestContext } from '../common/request/admin-context';
 import { createLoggerConfig } from '../common/logger/logger.config';
 import { buildSentryOptions } from '../instrument';
-import { EnterpriseAdminError as E } from '@ruidong/shared';
+import { EnterpriseAdminError as E } from '@stsoft/shared';
 import { createServer, Server } from 'http';
 import { randomUUID } from 'crypto';
 import { PinoLogger } from 'nestjs-pino';

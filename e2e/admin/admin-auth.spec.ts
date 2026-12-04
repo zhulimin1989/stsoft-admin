@@ -6,7 +6,7 @@ const adminPassword = process.env.ADMIN_PASSWORD || 'admin123';
 test.describe('管理员认证', () => {
   test('管理员登录页渲染', async ({ page }) => {
     await page.goto('/login');
-    await expect(page.getByText('睿动 · 管理后台')).toBeVisible();
+    await expect(page.getByText('石棠 · 管理后台')).toBeVisible();
     await expect(page.getByText('管理员登录')).toBeVisible();
   });
 

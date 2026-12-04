@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Alert, Button, List, Space, Tag, Typography } from 'antd';
-import type { EnterpriseAdminHistory, EnterpriseAdminHistoryEvent } from '@ruidong/shared';
+import type { EnterpriseAdminHistory, EnterpriseAdminHistoryEvent } from '@stsoft/shared';
 import { creationError, enterpriseAdminCreationApi as api } from '../../api/v2/enterpriseAdminCreations';
 import { actionLabels } from './formatters';
 export function RecordHistory({requestId,operatorId}:{requestId:string;operatorId:string}){

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import type { EnterpriseAdminCreationRecord } from '@ruidong/shared';
+import type { EnterpriseAdminCreationRecord } from '@stsoft/shared';
 import { creationError, enterpriseAdminCreationApi as api } from '../../api/v2/enterpriseAdminCreations';
 const terminal=new Set(['SUCCEEDED','FAILED_RETRYABLE','FAILED_MANUAL','VOIDED']);
 export const pollDelay=(attempt:number)=>Math.min(30000,2000*2**Math.min(attempt,4));

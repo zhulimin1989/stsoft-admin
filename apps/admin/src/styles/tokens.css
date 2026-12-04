@@ -1,25 +1,25 @@
 :root {
-  /* 纸色底(stsoft 纸色体系保留) + 克莱因蓝 IKB accent
+  /* 宣纸青底 + 深海蓝 ink + 风筝青 accent(与登录页/auth canvas 一致)
      Linear 化原则:靠 1px 边框分层而非投影、小圆角、紧凑密度 */
-  --bg-body: #F5F2EC;
-  --bg-panel: #FCFBF8;
-  --bg-sub: #F4F1EA;
-  --bg-hover: rgba(0, 47, 167, 0.045);
-  --bg-active: rgba(0, 47, 167, 0.08);
+  --bg-body: #EDF2E9;
+  --bg-panel: #FBFDF8;
+  --bg-sub: #EAF0E5;
+  --bg-hover: rgba(14, 42, 71, 0.045);
+  --bg-active: rgba(14, 42, 71, 0.08);
 
-  --primary: #002FA7;
-  --primary-hover: #0E3CB5;
-  --primary-dark: #0A0F1A;
-  --accent: #002FA7;
-  --accent-bg: rgba(0, 47, 167, 0.08);
+  --primary: #0E2A47;
+  --primary-hover: #19295B;
+  --primary-dark: #1B365D;
+  --accent: #2EC6D6;
+  --accent-bg: rgba(46, 198, 214, 0.14);
 
   --text: #2A2F3A;
   --text-secondary: #6B7280;
   --text-muted: #8B94A3;
 
-  --border: #C9CDD3;
-  --border-soft: #E5DFD3;
-  --border-divider: #EFEAE0;
+  --border: #C9D3D0;
+  --border-soft: #DCE5DC;
+  --border-divider: rgba(27, 54, 93, 0.08);
 
   --success: #4A9B7F;
   --success-bg: rgba(74, 155, 127, 0.14);

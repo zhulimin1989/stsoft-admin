@@ -1,4 +1,4 @@
-import type { EnterpriseAdminCreationRecord, EnterpriseAdminRecoveryReport, EnterpriseAdminHistory } from '@ruidong/shared';
+import type { EnterpriseAdminCreationRecord, EnterpriseAdminRecoveryReport, EnterpriseAdminHistory } from '@stsoft/shared';
 export const requestId='11111111-1111-4111-8111-111111111111',otherId='22222222-2222-4222-8222-222222222222';
 export function record(status:EnterpriseAdminCreationRecord['publicStatus']='SUBMITTED'):EnterpriseAdminCreationRecord {
   return {requestId,applicationId:'application-a',verificationId:'verification-a',source:'ADMIN_ASSISTED',verificationMethod:'ADMIN_OFFLINE',paymentMode:'ADMIN_WAIVED',

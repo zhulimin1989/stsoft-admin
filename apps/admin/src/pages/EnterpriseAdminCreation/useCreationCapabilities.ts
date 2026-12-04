@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import type { EnterpriseAdminCapabilities } from '@ruidong/shared';
+import type { EnterpriseAdminCapabilities } from '@stsoft/shared';
 import { enterpriseAdminCreationApi } from '../../api/v2/enterpriseAdminCreations';
 
 export function useCreationCapabilities(allowed: boolean) {

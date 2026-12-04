@@ -23,7 +23,7 @@ import type {
   InviteAdminMemberInput,
   UpdateAdminMemberInput,
   UpdateUserInput,
-} from '@ruidong/shared';
+} from '@stsoft/shared';
 import type { AxiosRequestConfig } from 'axios';
 import api from './axios';
 

@@ -8,7 +8,7 @@ import type { FastifyRequest } from 'fastify';
 import { Observable } from 'rxjs';
 import { runWithAdminRequestContext } from '../request/admin-context';
 import { isEnterpriseAdminUrl, enterpriseAdminOperationId, enterpriseAdminFailure } from '../../enterprise-admin/enterprise-admin-http';
-import { EnterpriseAdminError } from '@ruidong/shared';
+import { EnterpriseAdminError } from '@stsoft/shared';
 
 type AdminContextRequest = FastifyRequest & {
   id?: string;
