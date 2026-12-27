@@ -16,7 +16,10 @@ import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 import { Logger } from 'nestjs-pino';
 import { AppModule } from './app.module';
 import { assertProductionSecrets } from './common/utils/assert-production-secrets';
-import { registerSecurityPlugins } from './common/security/security.plugin';
+import {
+  registerSecurityPlugins,
+  resolveAdminTrustProxy,
+} from './common/security/security.plugin';
 import { registerRuntimePlaneGuard } from './common/security/runtime-plane';
 import { resolveCorsOrigins } from './common/security/cors-origins';
 import { RedisService } from './redis/redis.service';
@@ -26,10 +29,19 @@ import { ConfigService } from '@nestjs/config';
 async function bootstrap() {
   assertProductionSecrets();
 
+  // Fastify 5.12+ rejects numeric hop-count trustProxy for security, and
+  // `trustProxy: true` lets any client spoof X-Forwarded-For to bypass IP
+  // rate limiting. Zero hops keeps the process fail-closed; positive hops
+  // require an explicit trusted proxy IP/CIDR allowlist.
+  const trustProxy = resolveAdminTrustProxy(
+    process.env.ADMIN_TRUST_PROXY_HOPS,
+    process.env.ADMIN_TRUSTED_PROXY_CIDRS,
+  );
+
   const app = await NestFactory.create<NestFastifyApplication>(
     AppModule,
     new FastifyAdapter({
-      trustProxy: true,
+      trustProxy,
       bodyLimit: positiveInt(process.env.ADMIN_BODY_LIMIT_BYTES, 10 * 1024 * 1024),
       requestTimeout: 120_000,
       keepAliveTimeout: 72_000,

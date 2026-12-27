@@ -56,6 +56,43 @@ export function resolveSecurityOptions(opts: SecurityOptions = {}): Required<
   };
 }
 
+export function resolveTrustedProxyHops(value: string | undefined, fallback = 0): number {
+  const parsed = Number.parseInt(value ?? '', 10);
+  return Number.isInteger(parsed) && parsed >= 0 ? parsed : fallback;
+}
+
+export function resolveTrustedProxyCidrs(value: string | undefined): string[] {
+  return (value ?? '')
+    .split(',')
+    .map((item) => item.trim())
+    .filter(Boolean);
+}
+
+/**
+ * Fastify 5.12+ disabled numeric `trustProxy` hop counts because hop-count-only
+ * trust cannot validate the immediate peer and allows X-Forwarded-* spoofing.
+ * Untrusted `trustProxy: true` has the same spoofing risk, so trust is
+ * fail-closed by default. A positive hop count is an explicit opt-in gate and
+ * requires a concrete trusted proxy IP/CIDR allowlist.
+ */
+export function resolveAdminTrustProxy(
+  hopsValue: string | undefined,
+  trustedProxyCidrsValue: string | undefined,
+  fallback = 0,
+): boolean | string[] {
+  const hops = resolveTrustedProxyHops(hopsValue, fallback);
+  if (hops === 0) {
+    return false;
+  }
+  const cidrs = resolveTrustedProxyCidrs(trustedProxyCidrsValue);
+  if (cidrs.length === 0) {
+    throw new Error(
+      'ADMIN_TRUST_PROXY_HOPS > 0 requires ADMIN_TRUSTED_PROXY_CIDRS (comma-separated proxy IPs/CIDRs); Fastify 5.12+ no longer supports hop-count-only trustProxy',
+    );
+  }
+  return cidrs;
+}
+
 export function isExemptPath(url: string, exemptPaths: string[]): boolean {
   return exemptPaths.some((p) => url.startsWith(p));
 }
@@ -106,7 +143,8 @@ export async function registerSecurityPlugins(
     // to skip the limiter for this request.
     skipOnError: true, // don't block traffic if Redis is down
     allowList: (req: FastifyRequest) => isExemptPath(req.url ?? '', resolved.exemptPaths),
-    // Identify by IP. Respect x-forwarded-for because Fastify trustProxy is on.
+    // Identify by IP. X-Forwarded-For is only honored for explicitly trusted
+    // proxy IPs/CIDRs (ADMIN_TRUSTED_PROXY_CIDRS).
     keyGenerator: (req: FastifyRequest) => req.ip,
     // body.statusCode is what Fastify's default error handler consumes to set
     // the response code. Omitting it makes Fastify treat the body as data and

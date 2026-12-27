@@ -8,6 +8,11 @@ export default defineConfig({
     environment: 'jsdom',
     setupFiles: ['./src/test/setup.ts'],
     globals: true,
+    // Full-suite parallel runs on UI-heavy Ant Design pages can push
+    // userEvent interactions past Vitest's 5s default even though each file
+    // passes comfortably on its own. Keep enough headroom to avoid flakes.
+    testTimeout: 15000,
+    hookTimeout: 15000,
     css: false,
     coverage: {
       provider: 'v8',

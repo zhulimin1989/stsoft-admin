@@ -36,12 +36,13 @@
 
 - 启动前执行 `instrument.ts` 初始化 Sentry/OpenTelemetry。
 - 设置 `RUIDONG_SERVICE=admin-api`。
-- 使用 Fastify，开启 `trustProxy`、4MB body limit、120 秒请求超时和 72 秒 keep-alive。
+- 使用 Fastify，默认不信任转发头（`ADMIN_TRUST_PROXY_HOPS=0`）；正整数时必须同时配置 `ADMIN_TRUSTED_PROXY_CIDRS` 可信代理 IP/CIDR 白名单，否则启动失败；body limit 默认 10MB、120 秒请求超时和 72 秒 keep-alive。
 - 注册 cookie、Helmet/rate-limit 等安全插件。
 - 注册 runtime plane guard，限制服务以 `admin` 平面运行。
 - 全局前缀为 `/api`，URI versioning 前缀为 `/v`。
 - 非生产环境暴露 Swagger：`/api/docs`。
 - 默认监听 `ADMIN_PORT` 或 `3001`。
+- 可通过 `pnpm build:api:bun` 打包为独立 Bun 可执行文件（输出 `apps/api/dist/bun/admin-main.exe`，位于已被 git 忽略的 `dist/` 下）；通过 `pnpm startup:measure:api --target bun --runs 5` 或 `--target node` 对比统计启动时间（以 `Nest application successfully started` 日志为准并校验 `/api/health/live`）。
 
 主模块 `AppModule` 装配以下能力：
 

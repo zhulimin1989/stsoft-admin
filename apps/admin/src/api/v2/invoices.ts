@@ -213,8 +213,12 @@ export const invoiceApi = {
     const disposition = res.headers['content-disposition'] as string | undefined;
     const match = disposition?.match(/filename="?([^"]+)"?/i);
     const filename = match?.[1] ?? 'invoice.xlsx';
+    const contentType = res.headers['content-type'];
     const blob = new Blob([res.data], {
-      type: res.headers['content-type'] || 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+      type:
+        typeof contentType === 'string' && contentType
+          ? contentType
+          : 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
     });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');

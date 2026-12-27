@@ -42,7 +42,7 @@ const isoDateSchema = trimmedText('日期', 64).refine(
   '日期必须是有效 ISO 时间',
 );
 
-const sourceEvidenceSchema = z.record(z.unknown());
+const sourceEvidenceSchema = z.record(z.string(), z.unknown());
 
 const usageIntegerSchema = z.string()
   .trim()

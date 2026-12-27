@@ -20,7 +20,9 @@
     "db:migrate:prod": "pnpm --filter @stsoft/api prisma:migrate:prod",
     "db:bootstrap:prod": "pnpm --filter @stsoft/api prisma:bootstrap:prod",
     "prisma:generate": "pnpm --filter @stsoft/api prisma:generate",
-    "clean": "pnpm -r run clean"
+    "clean": "pnpm -r run clean",
+    "build:api:bun": "pnpm --filter @stsoft/api build:bun",
+    "startup:measure:api": "pnpm --filter @stsoft/api startup:measure"
   },
   "engines": {
     "node": ">=22.0.0",
@@ -28,6 +30,6 @@
   },
   "packageManager": "pnpm@12.23.0",
   "devDependencies": {
-    "@playwright/test": "1.60.0"
+    "@playwright/test": "1.66.1"
   }
 }

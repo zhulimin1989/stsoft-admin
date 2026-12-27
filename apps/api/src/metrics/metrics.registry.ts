@@ -1,10 +1,10 @@
-import { Counter, Histogram, Registry, collectDefaultMetrics } from 'prom-client';
+import { Counter, Histogram, Registry, collectDefaultMetrics } from '@prometheus-io/client';
 
 /**
  * Central Prometheus metrics registry.
  *
- * Naming convention: `ruidong_<domain>_<name>_<unit>` following prom-client
- * best practice. `_total` suffix for counters, `_seconds` for duration.
+ * Naming convention: `ruidong_<domain>_<name>_<unit>` following Prometheus
+ * client best practice. `_total` suffix for counters, `_seconds` for duration.
  *
  * Cardinality discipline:
  *   - HTTP histograms use method + route-pattern + status_class, NOT raw paths

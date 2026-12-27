@@ -2,6 +2,7 @@ import Fastify, { FastifyInstance } from 'fastify';
 import {
   registerSecurityPlugins,
   resolveSecurityOptions,
+  resolveAdminTrustProxy,
   isExemptPath,
   DEFAULT_SECURITY_OPTIONS,
 } from './security.plugin';
@@ -25,6 +26,28 @@ describe('resolveSecurityOptions', () => {
     expect(resolved.globalTimeWindow).toBe('10 seconds');
     expect(resolved.exemptPaths).toEqual(['/ping']);
     expect(resolved.env).toBe('production');
+  });
+});
+
+describe('resolveAdminTrustProxy', () => {
+  it('fail-closes when hop count is zero or unset', () => {
+    expect(resolveAdminTrustProxy('0', '127.0.0.1,10.0.0.0/8')).toBe(false);
+    expect(resolveAdminTrustProxy(undefined, '127.0.0.1')).toBe(false);
+  });
+
+  it('returns explicit trusted proxy CIDRs when hop trust is enabled', () => {
+    expect(
+      resolveAdminTrustProxy('1', ' 127.0.0.1 , 10.0.0.0/8 , '),
+    ).toEqual(['127.0.0.1', '10.0.0.0/8']);
+  });
+
+  it('requires an explicit CIDR allowlist for positive hop counts', () => {
+    expect(() => resolveAdminTrustProxy('1', undefined)).toThrow(
+      /ADMIN_TRUSTED_PROXY_CIDRS/,
+    );
+    expect(() => resolveAdminTrustProxy('1', ' , ')).toThrow(
+      /ADMIN_TRUSTED_PROXY_CIDRS/,
+    );
   });
 });
 
